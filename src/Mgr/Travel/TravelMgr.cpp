@@ -4588,8 +4588,9 @@ bool TravelMgr::IsRandomBotLocation(uint32 mapId, float x, float y, float z)
         return false;
 
     uint32 const zoneId = map->GetZoneId(PHASEMASK_NORMAL, x, y, z);
+    // Only regions of races that can log in: with Draenei kept offline, the Exodar and Azuremyst/Bloodmyst stay closed.
     for (uint8 race = RACE_HUMAN; race <= RACE_DRAENEI; ++race)
-        if (IsHomeZone(race, zoneId))
+        if (!(sPlayerbotAIConfig.DisabledLoginRaceMask & (1u << (race - 1))) && IsHomeZone(race, zoneId))
             return true;
     return false;
 }

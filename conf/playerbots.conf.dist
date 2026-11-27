@@ -1682,6 +1682,7 @@ Playerbots.RandomBotMaps = 0,1,530,571
 # Also allow race capitals and starting zones on maps missing from RandomBotMaps as random bot
 # destinations, e.g. with RandomBotMaps = 0,1: Eversong Woods, Ghostlands, Silvermoon City,
 # Azuremyst Isle, Bloodmyst Isle and the Exodar stay reachable while the rest of Outland does not.
+# Regions of races in Playerbots.DisabledLoginRaceMask are left out (1024 closes the Draenei ones).
 # Default: 0 (disabled)
 Playerbots.RandomBotStartingRegionsAnyMap = 0
 

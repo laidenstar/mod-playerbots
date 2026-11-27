@@ -888,7 +888,8 @@ public:
     // Whether Playerbots.HomeRegionRaceMask covers the bot's race.
     static bool HasHomeRegion(Player* bot);
     // Whether a random bot may be teleported to this spot: its map is in Playerbots.RandomBotMaps, or
-    // Playerbots.RandomBotStartingRegionsAnyMap is on and it lies in a race capital or starting zone.
+    // Playerbots.RandomBotStartingRegionsAnyMap is on and it lies in a race capital or starting zone
+    // of a race not in Playerbots.DisabledLoginRaceMask.
     static bool IsRandomBotLocation(uint32 mapId, float x, float y, float z);
     // Standing spots just in front of service NPCs (banker, vendor, trainer, ...) in a capital zone.
     std::vector<WorldLocation> const& GetCapitalSpots(uint32 zoneId) const;
